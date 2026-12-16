@@ -107,6 +107,8 @@ p{margin:0}
 .lv .key{margin-top:14px;font-size:.82rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:4px 16px}
 .lv .key i{display:inline-block;width:14px;border-top:2px dashed var(--blue);vertical-align:middle;margin-right:6px}
 
+.lv-track.two::after{left:calc(200%/7)}
+.voc{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.88rem}.voc div:first-child{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.voc b{font-weight:600}.voc span{color:var(--ink-mute)}.voc-t{height:10px;background:var(--paper-2);border-radius:5px;margin-top:8px;overflow:hidden}.voc-t i{display:block;height:100%;background:var(--bar)}
 .goals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .goals div{padding:22px 20px;border-left:1px solid var(--line)}
 .goals div:first-child{border-left:0}
@@ -553,6 +555,45 @@ thead th{border-bottom:1px solid var(--ink-mute)}
           </ol>
         </div>
       </div>
+    </div>
+
+    <div class="sec" id="cmk-study">
+      <h2>집과 학원에서 이어지는 조민규영어학습</h2>
+      <p class="lead">학원에서 직접 만든 학습 프로그램입니다. 시험을 보고 끝내지 않고, 틀린 것을 다시 맞힐 때까지 이어서 관리합니다.</p>
+      <div class="points" style="margin-top:16px">
+        <div><h3>네 영역을 따로 진단</h3><p>단어·문법·독해·듣기를 초6 수준부터 고3·수능 수준까지 한 단계씩 올라가며 확인합니다. 어느 단계에서 멈췄는지가 결과에 그대로 나옵니다.</p></div>
+        <div><h3>틀린 것부터 시작</h3><p>로그인하면 지난번에 틀린 단어와 문법이 먼저 나옵니다. 오답노트를 끝내야 그날의 정규과정이 열립니다.</p></div>
+        <div><h3>통과할 때까지, 그리고 한 달 뒤</h3><p>문법은 단원마다 80점이 넘어야 통과이고, 틀린 부분만 다시 풉니다. 통과한 단어와 문법은 한 달 뒤에 한 번 더 확인합니다.</p></div>
+        <div><h3>단어는 집에서도</h3><p>단어 학습은 휴대폰과 태블릿에서도 할 수 있습니다. 시험은 학원에서만 봅니다.</p></div>
+      </div>
+    </div>
+    <div class="sec">
+      <div class="split">
+        <div>
+          <h2>종합 성적표는 이렇게 나옵니다</h2>
+          <p class="lead">시험이 끝나면 영역별 위치와 다음 교재를 한 장으로 정리해 드립니다.</p>
+          <ul class="plain">
+            <li>영역마다 지금 몇 학년 수준인지</li>
+            <li>현재 어휘량과, 수능까지 필요한 약 6,000단어 중 남은 양</li>
+            <li>가장 먼저 채울 영역과 지금 배우는 교재</li>
+          </ul>
+        </div>
+        <div class="lv" aria-label="가상 학생의 종합 성적표 예시">
+          <h3>종합 성적표 예시</h3>
+          <p class="cap">이해를 돕기 위해 만든 가상의 중1 학생입니다</p>
+          <div class="lv-grid">
+            <div class="lv-axis" aria-hidden="true"><span>초6</span><span>중1</span><span>중2</span><span>중3</span><span>고1</span><span>고2</span><span>고3</span></div>
+            <div class="lv-name">듣기</div><div class="lv-track two"><div class="lv-bar" style="width:71.43%">고1</div></div>
+            <div class="lv-name">독해</div><div class="lv-track two"><div class="lv-bar" style="width:57.14%">중3</div></div>
+            <div class="lv-name">단어</div><div class="lv-track two"><div class="lv-bar" style="width:57.14%">중3</div></div>
+            <div class="lv-name">문법</div><div class="lv-track two"><div class="lv-bar low" style="width:28.57%">중1</div></div>
+          </div>
+          <p class="key"><span><i></i>현재 학년</span><span>연한 막대가 먼저 채울 영역입니다</span></p>
+          <div class="voc"><div><b>현재 어휘량 약 2,700개</b><span>수능까지 약 6,000개</span></div><div class="voc-t"><i style="width:45%"></i></div></div>
+          <p class="cap" style="margin-top:12px">이 학생은 문법부터 채웁니다. 중1 문법에서 틀린 단원을 먼저 끝내고 중2 문법으로 올라갑니다.</p>
+        </div>
+      </div>
+      <div class="btns" style="margin-top:24px"><a class="btn fill" href="#consult">우리 아이 레벨 확인하기</a></div>
     </div>
   </div>
 </section>
